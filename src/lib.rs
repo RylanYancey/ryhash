@@ -5,6 +5,8 @@ use foldhash::fast::FixedState;
 /// A Foldhash Hashmap with a fixed internal state.
 pub type FixedHashMap<K, V> = std::collections::HashMap<K, V, FixedHasher>;
 
+pub type FixedHashSet<K> = std::collections::HashSet<K, FixedHasher>;
+
 /// A hashmap for keys that are pre-hashed, such as with `getrandom::u64()` or TypeId::of::<T>().
 pub type NoHashMap<K, V> = std::collections::HashMap<K, V, std::hash::BuildHasherDefault<NoHasher>>;
 
